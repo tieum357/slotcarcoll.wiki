@@ -16,7 +16,7 @@ Once running, the home page will be as follow :
 10. Show cars needing revision
 11. List of all cars, or filtered results
 
-<img width="1348" height="1006" alt="01" src="https://github.com/user-attachments/assets/4c5c8283-27b1-45e8-8c80-2f256c025bea" />
+<img width="982" height="1119" alt="01" src="https://github.com/user-attachments/assets/71402082-a197-4168-b377-0bf7c4d9c697" />
 
 For car details, just click on : 
 
