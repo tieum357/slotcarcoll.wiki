@@ -1,8 +1,6 @@
-# Welcome to the slotcarcoll wiki!
-
-**Under Construction**
-
 Here some explanations about the app !
+
+# Home page
 
 Once running, the home page will be as follow : 
 
