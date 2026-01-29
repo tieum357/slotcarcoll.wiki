@@ -95,3 +95,13 @@ Just a simple way to list what you have in stock.
 _adding an existing Type+Reference part will add the quantity to the existing quantity_
 
 <img width="1229" height="428" alt="10" src="https://github.com/user-attachments/assets/575b064d-e797-43aa-b098-3c215b661810" />
+
+# Updates
+
+In the footer of the home page, you have a link to the changelog. You'll find here your version and its history
+
+<img width="364" height="112" alt="13" src="https://github.com/user-attachments/assets/ee807d91-222b-4e5c-bd90-f5cfb15a064c" />
+
+<img width="629" height="309" alt="14" src="https://github.com/user-attachments/assets/0b7c9cfd-5cb9-4447-b5ea-e69a295591cb" />
+
+Hope you will enjoy the little app ! 
