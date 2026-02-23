@@ -104,4 +104,40 @@ In the footer of the home page, you have a link to the changelog. You'll find he
 
 <img width="629" height="309" alt="14" src="https://github.com/user-attachments/assets/0b7c9cfd-5cb9-4447-b5ea-e69a295591cb" />
 
+# Import/Export - bulk edit cars
+
+On the options page, you'll find two buttons :
+
+<img width="347" height="159" alt="17" src="https://github.com/user-attachments/assets/b39e7945-2016-4027-8f03-0501b776fe31" />
+
+Export XLSX will export the whole collection. Clicking on it open a browse window to choose the destination folder and the name of the file that will be saved.
+
+Then, open the file and you will see that :
+
+<img width="2330" height="130" alt="18" src="https://github.com/user-attachments/assets/e7b21e7a-14f5-4e56-886a-cbf14c480ef2" />
+
+- id : the internal id of the car in the database. It is important because in case of modification in the others columns, this is the id that will be used to identify the car that will be updated.
+- others columns : all the caracteritics of the car. Some are mandatory, same thing as creating the car in the UI.
+- last column DELETE : if you enter DELETE in the cell, the car will be deleted
+
+
+So now for sample, I modify this excel file as bellow :
+
+<img width="2314" height="178" alt="19" src="https://github.com/user-attachments/assets/a2dd2513-a45c-4335-8e6a-0e88fff8e5a1" />
+
+- For the first car : I have added DELETE in the last cell, to delete the car with id 9
+- I add two new lines for creating two new cars. No id provided because it will be supplied by the database when creating them. I let others cells empty, default values in DB will be applied.
+
+I save the file, I click on the Import button, select the file and validate.
+
+Results are displayed :
+
+<img width="707" height="358" alt="20" src="https://github.com/user-attachments/assets/aefa521f-aaa0-478a-a350-6cab7029337f" />
+
+And I have the two new cars, and the first has been deleted :
+
+<img width="1347" height="403" alt="21" src="https://github.com/user-attachments/assets/8546e6cd-4ee3-4e73-a0cd-09c46247e6de" />
+
+
+
 Hope you will enjoy the little app ! 
