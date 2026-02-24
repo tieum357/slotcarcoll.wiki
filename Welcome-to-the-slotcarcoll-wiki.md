@@ -46,7 +46,7 @@ Once validated, car is created and its form is displayed :
 On the footer you have buttons to Modify, Delete, Go back home
 <img width="466" height="83" alt="05" src="https://github.com/user-attachments/assets/fe36e099-8c24-4a53-ba34-03d3f6711527" />
 
-# View list or view cards
+# View list or view cards or view world
 
 By default cars are listed as list view 
 
@@ -55,6 +55,11 @@ By default cars are listed as list view
 But you can switch as cards view if you prefer 
 
 <img width="322" height="299" alt="07" src="https://github.com/user-attachments/assets/b139ed1f-a4f2-4c37-962c-9cc3e373a796" />
+
+Clicking again show the world map, and you can click on countries for some information
+
+<img width="1108" height="758" alt="22" src="https://github.com/user-attachments/assets/21239144-5f9f-4a56-aa9a-ce54d217a756" />
+
 
 # Options
 
